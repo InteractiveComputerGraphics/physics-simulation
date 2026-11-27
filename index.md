@@ -44,6 +44,7 @@ For a deeper introduction to specific topics, see our tutorials:
 * [Finite differences](examples/finite_differences.html)
 * [Numerical integration](examples/numerical_integration.html)
 * [Quaternion rotation](examples/quaternion_rotation.html)
+* [Polar decomposition](examples/polar_decomposition.html)
 * [Heat equation](examples/heat_equation.html)
 
 ### Time Integration
